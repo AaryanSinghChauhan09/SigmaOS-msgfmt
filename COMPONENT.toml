@@ -1,0 +1,22 @@
+[component]
+name = "SigmaOS-msgfmt"
+kind = "library"
+version = "0.1.0"
+format = "rust"
+id = "msgfmt"
+license = "GPL-3.0-or-later"
+description = "msgfmt(1)-compatible .po to .mo binary message catalog compiler: msgctxt/msgid/msgid_plural/msgstr[N] parsing, fuzzy/untranslated filtering, PJW hash table with double hashing (byte-identical .mo vs msgfmt 0.21)"
+
+[component.metadata]
+category = "i18n"
+branch = "main"
+docs = "README.md"
+
+[contract]
+provides = ["msgfmt", "sigmaos-msgfmt"]
+depends_on = []
+
+[maturity]
+status = "stable"
+test_evidence = "cargo test: 10 unit + 4 CLI tests green; .mo output byte-identical vs msgfmt 0.21 across fixtures (hash sizes N=1..32, context/plural/fuzzy/escapes, multi-input merge); clippy -D warnings clean; fmt clean"
+next_milestone = "msgunfmt (.mo -> .po decompiler); msgcmp catalog comparison; -j jobs parallelism; --check-domain header validation"

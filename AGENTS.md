@@ -31,3 +31,7 @@ cargo fmt --check
   the observed quirk that prime 3 is skipped (`next_prime(2) == 5`).
 - Multiple input files merge into ONE catalog; default output is
   `messages.mo`, not per-file `.mo`.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-msgfmt-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.

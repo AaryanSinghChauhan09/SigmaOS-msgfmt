@@ -1,6 +1,6 @@
 ---
 name: sigmaos-msgfmt-maintenance
-description: Maintain SigmaOS-msgfmt (i18n): msgfmt(1)-compatible .po to .mo binary message catalog compiler: msgctxt/msgid/msgid_plural/msgstr[N] parsing, fuzzy/untranslated filtering, PJW hash table with double hashing (byte-identical .mo vs msgfmt 0.21)
+description: "Maintain SigmaOS-msgfmt (i18n): msgfmt(1)-compatible .po to .mo binary message catalog compiler: msgctxt/msgid/msgid_plural/msgstr[N] parsing, fuzzy/untranslated filtering, PJW hash table with double hashing (byte-identical .mo vs msgfmt 0.21)"
 ---
 
 # SigmaOS-msgfmt Maintenance & Parity Skill

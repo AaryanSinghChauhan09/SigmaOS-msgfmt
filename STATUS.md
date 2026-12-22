@@ -11,7 +11,7 @@
 
 ## 2. Connections
 
-- **Provides:** `msgfmt`, `sigmaos-msgfmt`
+- **Provides:** msgfmt, sigmaos-msgfmt
 - **Depends On:** None declared
 
 ## 3. AI Agent Rules & Competitor Parity

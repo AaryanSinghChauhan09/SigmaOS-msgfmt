@@ -6,7 +6,7 @@ msgfmt(1)-compatible .po to .mo binary message catalog compiler: msgctxt/msgid/m
 
 SigmaOS-msgfmt is a SigmaOS component. **Kind:** library · **Category:** i18n
 
-**Provides:** `msgfmt` `sigmaos-msgfmt`
+**Provides:** `msgfmt`, `sigmaos-msgfmt`
 
 **Depends on:** (none)
 

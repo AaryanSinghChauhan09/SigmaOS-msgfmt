@@ -2,7 +2,7 @@
 
 - **Description:** msgfmt(1)-compatible .po to .mo binary message catalog compiler: msgctxt/msgid/msgid_plural/msgstr[N] parsing, fuzzy/untranslated filtering, PJW hash table with double hashing (byte-identical .mo vs msgfmt 0.21)
 - **Kind:** library
-- **Language:** Rust · **Maturity:** stable
+- **Language:** Rust · **Maturity:** Stable
 - **Implementation:** Rust crate — 2 source file(s), ~930 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `msgfmt`, `sigmaos-msgfmt`

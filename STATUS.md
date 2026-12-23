@@ -24,7 +24,7 @@
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - **Next milestone:** msgunfmt (.mo -> .po decompiler); msgcmp catalog comparison; -j jobs parallelism; --check-domain header validation
 - **Test evidence:** cargo test: 10 unit + 4 CLI tests green; .mo output byte-identical vs msgfmt 0.21 across fixtures (hash sizes N=1..32, context/plural/fuzzy/escapes, multi-input merge); clippy -D warnings clean; fmt clean
 - Declared next milestone: msgunfmt (.mo -> .po decompiler); msgcmp catalog comparison; -j jobs parallelism; --check-domain header validation

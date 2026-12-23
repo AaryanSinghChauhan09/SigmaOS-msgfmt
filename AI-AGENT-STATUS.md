@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~1003 LOC + 1 shell script(s), ~6 LOC
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore: untrack cargo target/ build artifacts and ignore them (2026-12-22)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore(manifest): backfill language field (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 

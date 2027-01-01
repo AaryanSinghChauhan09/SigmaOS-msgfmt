@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: msgfmt(1)-compatible .po to .mo compiler
- msgfmt(1)-compatible .po to .mo compiler
+ SigmaOS component: msgfmt(1)-compatible .po to .mo compiler
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"

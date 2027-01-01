@@ -4,3 +4,4 @@ Cargo.lock
 *.swp
 __pycache__/
 target/
+/dist

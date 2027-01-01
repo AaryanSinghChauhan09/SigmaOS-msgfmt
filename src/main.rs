@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! msgfmt — sigmaos-msgfmt CLI: .po → .mo compiler.
 
 use sigmaos_msgfmt as m;

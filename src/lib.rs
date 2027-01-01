@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! msgfmt(1)-compatible `.po` → `.mo` binary message catalog compiler.
 //!
 //! Parses textual PO files (comments, flags, `msgctxt`, `msgid`,

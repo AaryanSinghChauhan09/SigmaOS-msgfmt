@@ -1,6 +1,7 @@
 ## SigmaOS-msgfmt
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-msgfmt — Development Plan
 - [msgfmt_Wiki](msgfmt_Wiki.md) — SigmaOS-msgfmt Component Wiki
 
 ## Fleet
